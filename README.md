@@ -12,3 +12,9 @@ Moved here from the DOCUMENTS repo on 2026-12-06; the map of where every DOCUMEN
 
 ---
 © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca)
+
+<!-- listings: Filtered Growth -->
+
+**For sale:** [62 listings seen for sale, pictures at full size](LISTINGS/README.md)
+
+<!-- /listings -->
