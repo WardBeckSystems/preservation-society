@@ -12,5 +12,5 @@ _Ward Beck Analog Distribution Amp DA with 12 cards and 11 back planes_
 
 Ward Beck Analog Distribution Amp DA with 12 cards and 11 back planes . Power supplies light up. Ward Beck Analog Distribution Amp DA with 12 cards and 11 back planes Two power supplies Untested but removed from Video studio Power supplies light up.
 
-![Analog Distribution Amp DA with 12 cards and 11 ba - 114641179041 - 01.jpg](<Analog Distribution Amp DA with 12 cards and 11 ba - 114641179041 - 01.jpg>)
-![Analog Distribution Amp DA with 12 cards and 11 ba - 114641179041 - 02.jpg](<Analog Distribution Amp DA with 12 cards and 11 ba - 114641179041 - 02.jpg>)
+![Analog Distribution Amp DA with 12 cards and 11 ba - 114641179041 - 01.jpg](<114641179041 - 01.jpg>)
+![Analog Distribution Amp DA with 12 cards and 11 ba - 114641179041 - 02.jpg](<114641179041 - 02.jpg>)

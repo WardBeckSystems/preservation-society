@@ -12,8 +12,8 @@ _Ward Beck Systems WBS M459A Buss Monitoring Module_
 
 Ward Beck Systems WBS M459A Buss Monitoring Module. Geart for Ward Beck Solid State Console. This Ward Beck Systems WBS M459A Buss Monitoring Module is a highly functional piece of equipment for those in need of a reliability. Geart for Ward Beck Solid State Console.
 
-![M459A - Effects Switcher Module - 135524407359 - 01.jpg](<M459A - Effects Switcher Module - 135524407359 - 01.jpg>)
-![M459A - Effects Switcher Module - 135524407359 - 02.jpg](<M459A - Effects Switcher Module - 135524407359 - 02.jpg>)
-![M459A - Effects Switcher Module - 135524407359 - 03.jpg](<M459A - Effects Switcher Module - 135524407359 - 03.jpg>)
-![M459A - Effects Switcher Module - 135524407359 - 04.jpg](<M459A - Effects Switcher Module - 135524407359 - 04.jpg>)
-![M459A - Effects Switcher Module - 135524407359 - 05.jpg](<M459A - Effects Switcher Module - 135524407359 - 05.jpg>)
+![M459A - Effects Switcher Module - 135524407359 - 01.jpg](<135524407359 - 01.jpg>)
+![M459A - Effects Switcher Module - 135524407359 - 02.jpg](<135524407359 - 02.jpg>)
+![M459A - Effects Switcher Module - 135524407359 - 03.jpg](<135524407359 - 03.jpg>)
+![M459A - Effects Switcher Module - 135524407359 - 04.jpg](<135524407359 - 04.jpg>)
+![M459A - Effects Switcher Module - 135524407359 - 05.jpg](<135524407359 - 05.jpg>)

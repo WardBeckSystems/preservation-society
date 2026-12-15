@@ -13,6 +13,6 @@ _Ward-Beck MP Series 4 Channel VU Meters_
 
 Fully functional. Taken from a TV studio environment. 4 channel Phoenix to XLR cable harness included.
 
-![MP Series 4 Channel VU Meters - 102437465 - 01.jpg](<MP Series 4 Channel VU Meters - 102437465 - 01.jpg>)
-![MP Series 4 Channel VU Meters - 102437465 - 02.jpg](<MP Series 4 Channel VU Meters - 102437465 - 02.jpg>)
-![MP Series 4 Channel VU Meters - 102437465 - 03.jpg](<MP Series 4 Channel VU Meters - 102437465 - 03.jpg>)
+![MP Series 4 Channel VU Meters - 102437465 - 01.jpg](<102437465 - 01.jpg>)
+![MP Series 4 Channel VU Meters - 102437465 - 02.jpg](<102437465 - 02.jpg>)
+![MP Series 4 Channel VU Meters - 102437465 - 03.jpg](<102437465 - 03.jpg>)

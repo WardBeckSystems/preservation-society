@@ -21,6 +21,6 @@ _Ward Beck WBS 5101 PC Board As-is_
 
 Ward Beck WBS 5101 PC Board As-is. As is Condition unknown As is Condition unknown
 
-![5101 PC Board As-is - 155850615711 - 01.jpg](<5101 PC Board As-is - 155850615711 - 01.jpg>)
-![5101 PC Board As-is - 155850615711 - 02.jpg](<5101 PC Board As-is - 155850615711 - 02.jpg>)
-![5101 PC Board As-is - 155850615711 - 03.jpg](<5101 PC Board As-is - 155850615711 - 03.jpg>)
+![5101 PC Board As-is - 155850615711 - 01.jpg](<155850615711 - 01.jpg>)
+![5101 PC Board As-is - 155850615711 - 02.jpg](<155850615711 - 02.jpg>)
+![5101 PC Board As-is - 155850615711 - 03.jpg](<155850615711 - 03.jpg>)

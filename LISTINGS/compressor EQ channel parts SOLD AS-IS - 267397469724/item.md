@@ -8,4 +8,4 @@ _WBS Ward-Beck Systems compressor/EQ/channel parts SOLD AS-IS_
 - Seen on: eBay
 - Link: https://www.ebay.com/itm/267397469724
 
-![compressor EQ channel parts SOLD AS-IS - 267397469724 - 01.jpg](<compressor EQ channel parts SOLD AS-IS - 267397469724 - 01.jpg>)
+![compressor EQ channel parts SOLD AS-IS - 267397469724 - 01.jpg](<267397469724 - 01.jpg>)

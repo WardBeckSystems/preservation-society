@@ -8,4 +8,4 @@ _Ward Beck Systems WBS QSP6 Audio Monitor Speaker 6 Input Mini Disk PC Outputs_
 - Seen on: eBay
 - Link: https://www.ebay.com/itm/335800655918
 
-![QSP6 Audio Monitor Speaker 6 Input Mini Disk PC Ou - 335800655918 - 01.jpg](<QSP6 Audio Monitor Speaker 6 Input Mini Disk PC Ou - 335800655918 - 01.jpg>)
+![QSP6 Audio Monitor Speaker 6 Input Mini Disk PC Ou - 335800655918 - 01.jpg](<335800655918 - 01.jpg>)

@@ -13,4 +13,4 @@ _Ward Beck  Faders_
 
 You receive 3 faders all the same and same quality&nbsp;
 
-![Faders - 37054011 - 01.jpg](<Faders - 37054011 - 01.jpg>)
+![Faders - 37054011 - 01.jpg](<37054011 - 01.jpg>)

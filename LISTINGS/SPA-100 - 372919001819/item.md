@@ -12,8 +12,8 @@ _Ward-Beck Systems Wbs Spa-100 Stereo Headphone Amp For Mounting_
 
 WARD-BECK SYSTEMS WBS SPA-100 STEREO HEADPHONE AMP FOR MOUNTING. ONE SPA-100 STEREO HEADPHONE CARD. HIGH POWER AND FULLY FUSED. SOUNDS GREAT. THIS IS AN PROJECT CARD TO MAKE A GREAT HEADPHONE AMP. ONLY THE CARD AS SHOWN IS INCLUDED. PLEASE SEE PHOTOS AFTER DESCRIPTION... ONE SPA-100 STEREO HEADPHONE CARD. HIGH POWER AND FULLY FUSED. SOUNDS GREAT. QUALITY VINTAGE MANUFACTURE. COMPACT, GREAT SOUNDING. THIS IS AN PROJECT CARD TO MAKE A GREAT HEADPHONE AMP. ONLY THE CARD AS SHOWN IS INCLUDED. Please see photos! NICE EXAMPLE OF THIS RARE VINTAGE PART. Please feel free to e-mail any questions . VISIT MY EBAY STORE. Happy to ship worldwide and to combine shipping. Local pick up always possible. TRACKABLE SHIPPING TO CONTINENTAL U.S.A. FOR $22. Trackable shipping to Europe ~$65. Shipping to Asia & Australia will be somewhat more expensive. Post is reasonable and reliable. THANK YOU FOR LOOKING! Pictures sell! Auctiva offers Free Image Hosting and Editing. The complete eBay Selling Solution.
 
-![SPA-100 - Stereo Headphone Amp For Mounting - 372919001819 - 01.jpg](<SPA-100 - Stereo Headphone Amp For Mounting - 372919001819 - 01.jpg>)
-![SPA-100 - Stereo Headphone Amp For Mounting - 372919001819 - 02.jpg](<SPA-100 - Stereo Headphone Amp For Mounting - 372919001819 - 02.jpg>)
-![SPA-100 - Stereo Headphone Amp For Mounting - 372919001819 - 03.jpg](<SPA-100 - Stereo Headphone Amp For Mounting - 372919001819 - 03.jpg>)
-![SPA-100 - Stereo Headphone Amp For Mounting - 372919001819 - 04.jpg](<SPA-100 - Stereo Headphone Amp For Mounting - 372919001819 - 04.jpg>)
-![SPA-100 - Stereo Headphone Amp For Mounting - 372919001819 - 05.jpg](<SPA-100 - Stereo Headphone Amp For Mounting - 372919001819 - 05.jpg>)
+![SPA-100 - Stereo Headphone Amp For Mounting - 372919001819 - 01.jpg](<372919001819 - 01.jpg>)
+![SPA-100 - Stereo Headphone Amp For Mounting - 372919001819 - 02.jpg](<372919001819 - 02.jpg>)
+![SPA-100 - Stereo Headphone Amp For Mounting - 372919001819 - 03.jpg](<372919001819 - 03.jpg>)
+![SPA-100 - Stereo Headphone Amp For Mounting - 372919001819 - 04.jpg](<372919001819 - 04.jpg>)
+![SPA-100 - Stereo Headphone Amp For Mounting - 372919001819 - 05.jpg](<372919001819 - 05.jpg>)

@@ -19,7 +19,7 @@ One unit has “needs bulb” written on the side.
 
 $100
 
-![M461S - Input Module - 91538878 - 01.jpg](<M461S - Input Module - 91538878 - 01.jpg>)
-![M461S - Input Module - 91538878 - 02.jpg](<M461S - Input Module - 91538878 - 02.jpg>)
-![M461S - Input Module - 91538878 - 03.jpg](<M461S - Input Module - 91538878 - 03.jpg>)
-![M461S - Input Module - 91538878 - 04.jpg](<M461S - Input Module - 91538878 - 04.jpg>)
+![M461S - Input Module - 91538878 - 01.jpg](<91538878 - 01.jpg>)
+![M461S - Input Module - 91538878 - 02.jpg](<91538878 - 02.jpg>)
+![M461S - Input Module - 91538878 - 03.jpg](<91538878 - 03.jpg>)
+![M461S - Input Module - 91538878 - 04.jpg](<91538878 - 04.jpg>)

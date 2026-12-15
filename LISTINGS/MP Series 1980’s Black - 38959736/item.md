@@ -13,6 +13,6 @@ _Ward Beck MP Series 1980’s Black_
 
 Vintage reference meters. Perfect condition.￼
 
-![MP Series 1980’s Black - 38959736 - 01.jpg](<MP Series 1980’s Black - 38959736 - 01.jpg>)
-![MP Series 1980’s Black - 38959736 - 02.jpg](<MP Series 1980’s Black - 38959736 - 02.jpg>)
-![MP Series 1980’s Black - 38959736 - 03.jpg](<MP Series 1980’s Black - 38959736 - 03.jpg>)
+![MP Series 1980’s Black - 38959736 - 01.jpg](<38959736 - 01.jpg>)
+![MP Series 1980’s Black - 38959736 - 02.jpg](<38959736 - 02.jpg>)
+![MP Series 1980’s Black - 38959736 - 03.jpg](<38959736 - 03.jpg>)

@@ -22,5 +22,5 @@ WARD BECK
 Loudness
 Montréal, QC · Location is approximate
 
-![Meter Surround - 1436443305312649 - 01.jpg](<Meter Surround - 1436443305312649 - 01.jpg>)
-![Meter Surround - 1436443305312649 - 02.jpg](<Meter Surround - 1436443305312649 - 02.jpg>)
+![Meter Surround - 1436443305312649 - 01.jpg](<1436443305312649 - 01.jpg>)
+![Meter Surround - 1436443305312649 - 02.jpg](<1436443305312649 - 02.jpg>)

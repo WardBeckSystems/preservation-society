@@ -21,7 +21,7 @@ _Rack Mount WBS Ward-Beck Systems RA-24 Audio / Video Routing Switcher_
 
 Rack Mount WBS Ward-Beck Systems RA-24 Audio / Video Routing Switcher. Rack Mount WBS Ward-Beck Systems RA-24 Audio / Video Routing Switcher COMES AS SHOWN. Rack Mount WBS Ward-Beck Systems RA-24 Audio / Video Routing Switcher COMES AS SHOWN.
 
-![Rack Mount RA-24 Audio Video Routing Switcher - 336688020663 - 01.jpg](<Rack Mount RA-24 Audio Video Routing Switcher - 336688020663 - 01.jpg>)
-![Rack Mount RA-24 Audio Video Routing Switcher - 336688020663 - 02.jpg](<Rack Mount RA-24 Audio Video Routing Switcher - 336688020663 - 02.jpg>)
-![Rack Mount RA-24 Audio Video Routing Switcher - 336688020663 - 03.jpg](<Rack Mount RA-24 Audio Video Routing Switcher - 336688020663 - 03.jpg>)
-![Rack Mount RA-24 Audio Video Routing Switcher - 336688020663 - 04.jpg](<Rack Mount RA-24 Audio Video Routing Switcher - 336688020663 - 04.jpg>)
+![Rack Mount RA-24 Audio Video Routing Switcher - 336688020663 - 01.jpg](<336688020663 - 01.jpg>)
+![Rack Mount RA-24 Audio Video Routing Switcher - 336688020663 - 02.jpg](<336688020663 - 02.jpg>)
+![Rack Mount RA-24 Audio Video Routing Switcher - 336688020663 - 03.jpg](<336688020663 - 03.jpg>)
+![Rack Mount RA-24 Audio Video Routing Switcher - 336688020663 - 04.jpg](<336688020663 - 04.jpg>)

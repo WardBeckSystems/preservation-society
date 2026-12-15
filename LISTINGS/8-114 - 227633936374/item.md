@@ -21,6 +21,6 @@ _Ward-Beck Systems 8-114 ISS 9 Vintage Broadcast Audio Circuit Board Module WBS_
 
 Ward-Beck Systems 8-114 ISS 9 Vintage Broadcast Audio Circuit Board Module WBS. Item is good condition.Sold AS IS/AS Pictured.You will get exactly what is in the pictures.This unit has been pulled from working environment. I only ship via FedEx Ground &E buy international shipping for international shipping.Shipping is not refundable on return.Local pickup always available at no charge.Let me know and l will invoice you without the shipping charge.if item valued over $750 will require signature upon delivery.📦 Item is good condition.Sold AS IS/AS Pictured.You will get exactly what is in the pictures.This unit has been pulled from working environment. I only ship via FedEx Ground &E buy international shipping for international shipping.Shipping is not refundable on return.Local pickup always available at no charge.Let me know and l will invoice you without the shipping charge.if item valued over $750 will require signature upon delivery.📦
 
-![8-114 - ISS 9 Broadcast Audio Circuit Board Module - 227633936374 - 01.jpg](<8-114 - ISS 9 Broadcast Audio Circuit Board Module - 227633936374 - 01.jpg>)
-![8-114 - ISS 9 Broadcast Audio Circuit Board Module - 227633936374 - 02.jpg](<8-114 - ISS 9 Broadcast Audio Circuit Board Module - 227633936374 - 02.jpg>)
-![8-114 - ISS 9 Broadcast Audio Circuit Board Module - 227633936374 - 03.jpg](<8-114 - ISS 9 Broadcast Audio Circuit Board Module - 227633936374 - 03.jpg>)
+![8-114 - ISS 9 Broadcast Audio Circuit Board Module - 227633936374 - 01.jpg](<227633936374 - 01.jpg>)
+![8-114 - ISS 9 Broadcast Audio Circuit Board Module - 227633936374 - 02.jpg](<227633936374 - 02.jpg>)
+![8-114 - ISS 9 Broadcast Audio Circuit Board Module - 227633936374 - 03.jpg](<227633936374 - 03.jpg>)

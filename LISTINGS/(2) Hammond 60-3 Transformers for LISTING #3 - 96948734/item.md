@@ -19,6 +19,6 @@ This is our 3rd listing for 2 (Two)  Hammond 60-3 Transformers , commonly used i
 
 ONE BID FOR TWO HAMMOND 60-3 TRANSFORMERS.
 
-![(2) Hammond 60-3 Transformers for LISTING #3 - 96948734 - 01.jpg](<(2) Hammond 60-3 Transformers for LISTING #3 - 96948734 - 01.jpg>)
-![(2) Hammond 60-3 Transformers for LISTING #3 - 96948734 - 02.jpg](<(2) Hammond 60-3 Transformers for LISTING #3 - 96948734 - 02.jpg>)
-![(2) Hammond 60-3 Transformers for LISTING #3 - 96948734 - 03.jpg](<(2) Hammond 60-3 Transformers for LISTING #3 - 96948734 - 03.jpg>)
+![(2) Hammond 60-3 Transformers for LISTING #3 - 96948734 - 01.jpg](<96948734 - 01.jpg>)
+![(2) Hammond 60-3 Transformers for LISTING #3 - 96948734 - 02.jpg](<96948734 - 02.jpg>)
+![(2) Hammond 60-3 Transformers for LISTING #3 - 96948734 - 03.jpg](<96948734 - 03.jpg>)

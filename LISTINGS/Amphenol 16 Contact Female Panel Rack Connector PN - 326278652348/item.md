@@ -21,5 +21,5 @@ _Amphenol 16 Contact Female Panel Rack Connector PN 26-190-16 - Ward-Beck_
 
 Working recovered connector
 
-![Amphenol 16 Contact Female Panel Rack Connector PN - 326278652348 - 01.jpg](<Amphenol 16 Contact Female Panel Rack Connector PN - 326278652348 - 01.jpg>)
-![Amphenol 16 Contact Female Panel Rack Connector PN - 326278652348 - 02.jpg](<Amphenol 16 Contact Female Panel Rack Connector PN - 326278652348 - 02.jpg>)
+![Amphenol 16 Contact Female Panel Rack Connector PN - 326278652348 - 01.jpg](<326278652348 - 01.jpg>)
+![Amphenol 16 Contact Female Panel Rack Connector PN - 326278652348 - 02.jpg](<326278652348 - 02.jpg>)

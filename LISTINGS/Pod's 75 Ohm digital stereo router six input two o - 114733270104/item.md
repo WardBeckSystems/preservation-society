@@ -12,5 +12,5 @@ _Ward Beck Pod's 75 Ohm digital  stereo router six input two output_
 
 Ward Beck Pod's 75 Ohm digital stereo router six input two output. Six stereo input, stereo output. Ward Beck Pod's 75 Ohm digital stereo router six input two output single rack space... Six stereo input, stereo output
 
-![Pod's 75 Ohm digital stereo router six input two o - 114733270104 - 01.jpg](<Pod's 75 Ohm digital stereo router six input two o - 114733270104 - 01.jpg>)
-![Pod's 75 Ohm digital stereo router six input two o - 114733270104 - 02.jpg](<Pod's 75 Ohm digital stereo router six input two o - 114733270104 - 02.jpg>)
+![Pod's 75 Ohm digital stereo router six input two o - 114733270104 - 01.jpg](<114733270104 - 01.jpg>)
+![Pod's 75 Ohm digital stereo router six input two o - 114733270104 - 02.jpg](<114733270104 - 02.jpg>)

@@ -13,6 +13,6 @@ _Ward Beck MP Series MPS 2 1970’s Black_
 
 Classic vintage VU meters. Excellent condition. No power supply.￼
 
-![MP Series MPS 2 1970’s Black - 38959689 - 01.jpg](<MP Series MPS 2 1970’s Black - 38959689 - 01.jpg>)
-![MP Series MPS 2 1970’s Black - 38959689 - 02.jpg](<MP Series MPS 2 1970’s Black - 38959689 - 02.jpg>)
-![MP Series MPS 2 1970’s Black - 38959689 - 03.jpg](<MP Series MPS 2 1970’s Black - 38959689 - 03.jpg>)
+![MP Series MPS 2 1970’s Black - 38959689 - 01.jpg](<38959689 - 01.jpg>)
+![MP Series MPS 2 1970’s Black - 38959689 - 02.jpg](<38959689 - 02.jpg>)
+![MP Series MPS 2 1970’s Black - 38959689 - 03.jpg](<38959689 - 03.jpg>)

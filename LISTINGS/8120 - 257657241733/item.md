@@ -12,5 +12,5 @@ _Dialight 554-1121 and 523-8120 series switch components mounted Ward Beck_
 
 Dialight 554-1121 and 523-8120 series switch components mounted Ward Beck . Dialight 554-1121 and 523-8120 series switch components mounted Ward Beck used from working console Dialight 554-1121 and 523-8120 series switch components mounted Ward Beck used from working console
 
-![8120 - Dialight 554-1121 and 523 - series switch componen - 257657241733 - 01.jpg](<8120 - Dialight 554-1121 and 523 - series switch componen - 257657241733 - 01.jpg>)
-![8120 - Dialight 554-1121 and 523 - series switch componen - 257657241733 - 02.jpg](<8120 - Dialight 554-1121 and 523 - series switch componen - 257657241733 - 02.jpg>)
+![8120 - Dialight 554-1121 and 523 - series switch componen - 257657241733 - 01.jpg](<257657241733 - 01.jpg>)
+![8120 - Dialight 554-1121 and 523 - series switch componen - 257657241733 - 02.jpg](<257657241733 - 02.jpg>)

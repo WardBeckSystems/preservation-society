@@ -8,4 +8,4 @@ _Ward-Beck IMP-8M8F Impedance Converter Panel - 8 Male/8 Female XLR to BNC NEW_
 - Seen on: eBay
 - Link: https://www.ebay.com/itm/187688947821
 
-![IMP-8M8F Impedance Converter Panel - 8 Male 8 Fema - 187688947821 - 01.jpg](<IMP-8M8F Impedance Converter Panel - 8 Male 8 Fema - 187688947821 - 01.jpg>)
+![IMP-8M8F Impedance Converter Panel - 8 Male 8 Fema - 187688947821 - 01.jpg](<187688947821 - 01.jpg>)

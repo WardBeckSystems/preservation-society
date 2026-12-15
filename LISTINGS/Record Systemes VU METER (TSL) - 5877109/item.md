@@ -16,10 +16,10 @@ Record Systemes VU METER
 
 Professionally VU METER made by the french company Record Systemes
 
-![Record Systemes VU METER (TSL) - 5877109 - 01.jpg](<Record Systemes VU METER (TSL) - 5877109 - 01.jpg>)
-![Record Systemes VU METER (TSL) - 5877109 - 02.jpg](<Record Systemes VU METER (TSL) - 5877109 - 02.jpg>)
-![Record Systemes VU METER (TSL) - 5877109 - 03.jpg](<Record Systemes VU METER (TSL) - 5877109 - 03.jpg>)
-![Record Systemes VU METER (TSL) - 5877109 - 04.jpg](<Record Systemes VU METER (TSL) - 5877109 - 04.jpg>)
-![Record Systemes VU METER (TSL) - 5877109 - 05.jpg](<Record Systemes VU METER (TSL) - 5877109 - 05.jpg>)
-![Record Systemes VU METER (TSL) - 5877109 - 06.jpg](<Record Systemes VU METER (TSL) - 5877109 - 06.jpg>)
-![Record Systemes VU METER (TSL) - 5877109 - 07.jpg](<Record Systemes VU METER (TSL) - 5877109 - 07.jpg>)
+![Record Systemes VU METER (TSL) - 5877109 - 01.jpg](<5877109 - 01.jpg>)
+![Record Systemes VU METER (TSL) - 5877109 - 02.jpg](<5877109 - 02.jpg>)
+![Record Systemes VU METER (TSL) - 5877109 - 03.jpg](<5877109 - 03.jpg>)
+![Record Systemes VU METER (TSL) - 5877109 - 04.jpg](<5877109 - 04.jpg>)
+![Record Systemes VU METER (TSL) - 5877109 - 05.jpg](<5877109 - 05.jpg>)
+![Record Systemes VU METER (TSL) - 5877109 - 06.jpg](<5877109 - 06.jpg>)
+![Record Systemes VU METER (TSL) - 5877109 - 07.jpg](<5877109 - 07.jpg>)

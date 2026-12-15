@@ -21,10 +21,10 @@ _Potentiometer 600 Ohms Part #10-012 6258614 Used On Ward Beck PL Stations_
 
 Potentiometer 600 Ohms Part #10-012 6258614 Used On Ward Beck PL Stations. New potentiometers used on Ward Beck PL Stations. New potentiometers used on Ward Beck PL Stations.
 
-![Potentiometer 600 Ohms Part #10-012 6258614 Used O - 135684804383 - 01.jpg](<Potentiometer 600 Ohms Part #10-012 6258614 Used O - 135684804383 - 01.jpg>)
-![Potentiometer 600 Ohms Part #10-012 6258614 Used O - 135684804383 - 02.jpg](<Potentiometer 600 Ohms Part #10-012 6258614 Used O - 135684804383 - 02.jpg>)
-![Potentiometer 600 Ohms Part #10-012 6258614 Used O - 135684804383 - 03.jpg](<Potentiometer 600 Ohms Part #10-012 6258614 Used O - 135684804383 - 03.jpg>)
-![Potentiometer 600 Ohms Part #10-012 6258614 Used O - 135684804383 - 04.jpg](<Potentiometer 600 Ohms Part #10-012 6258614 Used O - 135684804383 - 04.jpg>)
-![Potentiometer 600 Ohms Part #10-012 6258614 Used O - 135684804383 - 05.jpg](<Potentiometer 600 Ohms Part #10-012 6258614 Used O - 135684804383 - 05.jpg>)
-![Potentiometer 600 Ohms Part #10-012 6258614 Used O - 135684804383 - 06.jpg](<Potentiometer 600 Ohms Part #10-012 6258614 Used O - 135684804383 - 06.jpg>)
-![Potentiometer 600 Ohms Part #10-012 6258614 Used O - 135684804383 - 07.jpg](<Potentiometer 600 Ohms Part #10-012 6258614 Used O - 135684804383 - 07.jpg>)
+![Potentiometer 600 Ohms Part #10-012 6258614 Used O - 135684804383 - 01.jpg](<135684804383 - 01.jpg>)
+![Potentiometer 600 Ohms Part #10-012 6258614 Used O - 135684804383 - 02.jpg](<135684804383 - 02.jpg>)
+![Potentiometer 600 Ohms Part #10-012 6258614 Used O - 135684804383 - 03.jpg](<135684804383 - 03.jpg>)
+![Potentiometer 600 Ohms Part #10-012 6258614 Used O - 135684804383 - 04.jpg](<135684804383 - 04.jpg>)
+![Potentiometer 600 Ohms Part #10-012 6258614 Used O - 135684804383 - 05.jpg](<135684804383 - 05.jpg>)
+![Potentiometer 600 Ohms Part #10-012 6258614 Used O - 135684804383 - 06.jpg](<135684804383 - 06.jpg>)
+![Potentiometer 600 Ohms Part #10-012 6258614 Used O - 135684804383 - 07.jpg](<135684804383 - 07.jpg>)

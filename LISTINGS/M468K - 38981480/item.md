@@ -13,5 +13,5 @@ _Ward Beck M468K 1970's_
 
 Hi selling extra unit from a ward beck board. Ward Beck M468K. Shipping cost will be determined by location.
 
-![M468K - 8 Way Relay Switcher - 38981480 - 01.jpg](<M468K - 8 Way Relay Switcher - 38981480 - 01.jpg>)
-![M468K - 8 Way Relay Switcher - 38981480 - 02.jpg](<M468K - 8 Way Relay Switcher - 38981480 - 02.jpg>)
+![M468K - 8 Way Relay Switcher - 38981480 - 01.jpg](<38981480 - 01.jpg>)
+![M468K - 8 Way Relay Switcher - 38981480 - 02.jpg](<38981480 - 02.jpg>)

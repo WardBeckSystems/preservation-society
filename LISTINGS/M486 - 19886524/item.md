@@ -16,6 +16,6 @@ Worldwide Shipping!
 
 Original vintage ward beck m468-j group modules for your vintage m460 series console.  All buttons and switches present, good condition, no issues.  I have multiples a available, please specify quantity at checkout. Parts, as-is. -Enjoy!
 
-![M486 - j group routing modules c 1970s 1980 original anal - 19886524 - 01.jpg](<M486 - j group routing modules c 1970s 1980 original anal - 19886524 - 01.jpg>)
-![M486 - j group routing modules c 1970s 1980 original anal - 19886524 - 02.jpg](<M486 - j group routing modules c 1970s 1980 original anal - 19886524 - 02.jpg>)
-![M486 - j group routing modules c 1970s 1980 original anal - 19886524 - 03.jpg](<M486 - j group routing modules c 1970s 1980 original anal - 19886524 - 03.jpg>)
+![M486 - j group routing modules c 1970s 1980 original anal - 19886524 - 01.jpg](<19886524 - 01.jpg>)
+![M486 - j group routing modules c 1970s 1980 original anal - 19886524 - 02.jpg](<19886524 - 02.jpg>)
+![M486 - j group routing modules c 1970s 1980 original anal - 19886524 - 03.jpg](<19886524 - 03.jpg>)

@@ -15,8 +15,8 @@ Pair of mounted and by passable 1:1 WARD BECK transformers (60-3 84002) equipped
 
 Has smooth bypass switches on the box.
 
-![84002 Transformers - 58836270 - 01.jpg](<84002 Transformers - 58836270 - 01.jpg>)
-![84002 Transformers - 58836270 - 02.jpg](<84002 Transformers - 58836270 - 02.jpg>)
-![84002 Transformers - 58836270 - 03.jpg](<84002 Transformers - 58836270 - 03.jpg>)
-![84002 Transformers - 58836270 - 04.jpg](<84002 Transformers - 58836270 - 04.jpg>)
-![84002 Transformers - 58836270 - 05.jpg](<84002 Transformers - 58836270 - 05.jpg>)
+![84002 Transformers - 58836270 - 01.jpg](<58836270 - 01.jpg>)
+![84002 Transformers - 58836270 - 02.jpg](<58836270 - 02.jpg>)
+![84002 Transformers - 58836270 - 03.jpg](<58836270 - 03.jpg>)
+![84002 Transformers - 58836270 - 04.jpg](<58836270 - 04.jpg>)
+![84002 Transformers - 58836270 - 05.jpg](<58836270 - 05.jpg>)

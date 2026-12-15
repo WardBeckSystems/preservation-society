@@ -9,4 +9,4 @@ _MP Series by Ward-Beck Systems analog VO meters_
 - Condition: --not specified
 - Link: https://www.ebay.com/itm/286303757881
 
-![MP Series analog VO meters - 286303757881 - 01.jpg](<MP Series analog VO meters - 286303757881 - 01.jpg>)
+![MP Series analog VO meters - 286303757881 - 01.jpg](<286303757881 - 01.jpg>)

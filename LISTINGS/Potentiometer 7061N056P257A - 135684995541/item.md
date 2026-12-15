@@ -21,5 +21,5 @@ _Ward Beck Potentiometer 7061N056P257A_
 
 Ward Beck Potentiometer 7061N056P257A. ABC Ward Beck 7061N056257A SCHWEBERIZED Components ABC Ward Beck 7061N056257A SCHWEBERIZED Components
 
-![Potentiometer 7061N056P257A - 135684995541 - 01.jpg](<Potentiometer 7061N056P257A - 135684995541 - 01.jpg>)
-![Potentiometer 7061N056P257A - 135684995541 - 02.jpg](<Potentiometer 7061N056P257A - 135684995541 - 02.jpg>)
+![Potentiometer 7061N056P257A - 135684995541 - 01.jpg](<135684995541 - 01.jpg>)
+![Potentiometer 7061N056P257A - 135684995541 - 02.jpg](<135684995541 - 02.jpg>)

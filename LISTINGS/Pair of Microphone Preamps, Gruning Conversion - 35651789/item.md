@@ -27,7 +27,7 @@ Buy with confidence! I pack all my gear very carefully and make every attempt to
 
 Thanks for looking!
 
-![Pair of Microphone Preamps, Gruning Conversion - 35651789 - 01.jpg](<Pair of Microphone Preamps, Gruning Conversion - 35651789 - 01.jpg>)
-![Pair of Microphone Preamps, Gruning Conversion - 35651789 - 02.jpg](<Pair of Microphone Preamps, Gruning Conversion - 35651789 - 02.jpg>)
-![Pair of Microphone Preamps, Gruning Conversion - 35651789 - 03.jpg](<Pair of Microphone Preamps, Gruning Conversion - 35651789 - 03.jpg>)
-![Pair of Microphone Preamps, Gruning Conversion - 35651789 - 04.jpg](<Pair of Microphone Preamps, Gruning Conversion - 35651789 - 04.jpg>)
+![Pair of Microphone Preamps, Gruning Conversion - 35651789 - 01.jpg](<35651789 - 01.jpg>)
+![Pair of Microphone Preamps, Gruning Conversion - 35651789 - 02.jpg](<35651789 - 02.jpg>)
+![Pair of Microphone Preamps, Gruning Conversion - 35651789 - 03.jpg](<35651789 - 03.jpg>)
+![Pair of Microphone Preamps, Gruning Conversion - 35651789 - 04.jpg](<35651789 - 04.jpg>)

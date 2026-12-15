@@ -13,7 +13,7 @@ _Ward Beck Eqs And Rack Ward Beck_
 
 5 Ward Beck EQS &amp; vintage King rack power supply
 
-![Eqs And Rack - 4417525 - 01.jpg](<Eqs And Rack - 4417525 - 01.jpg>)
-![Eqs And Rack - 4417525 - 02.jpg](<Eqs And Rack - 4417525 - 02.jpg>)
-![Eqs And Rack - 4417525 - 03.jpg](<Eqs And Rack - 4417525 - 03.jpg>)
-![Eqs And Rack - 4417525 - 04.jpg](<Eqs And Rack - 4417525 - 04.jpg>)
+![Eqs And Rack - 4417525 - 01.jpg](<4417525 - 01.jpg>)
+![Eqs And Rack - 4417525 - 02.jpg](<4417525 - 02.jpg>)
+![Eqs And Rack - 4417525 - 03.jpg](<4417525 - 03.jpg>)
+![Eqs And Rack - 4417525 - 04.jpg](<4417525 - 04.jpg>)

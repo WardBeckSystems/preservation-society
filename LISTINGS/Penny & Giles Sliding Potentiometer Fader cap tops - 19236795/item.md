@@ -21,4 +21,4 @@ Categorize instruments by color fader caps when mixing to make it easier
 
 Same used on API, Neve, Ward Beck
 
-![Penny & Giles Sliding Potentiometer Fader cap tops - 19236795 - 01.jpg](<Penny & Giles Sliding Potentiometer Fader cap tops - 19236795 - 01.jpg>)
+![Penny & Giles Sliding Potentiometer Fader cap tops - 19236795 - 01.jpg](<19236795 - 01.jpg>)

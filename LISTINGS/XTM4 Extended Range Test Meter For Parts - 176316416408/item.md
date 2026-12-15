@@ -8,4 +8,4 @@ _Ward-Beck XTM4 Extended Range Test Meter For Parts_
 - Seen on: eBay
 - Link: https://www.ebay.com/itm/176316416408
 
-![XTM4 Extended Range Test Meter For Parts - 176316416408 - 01.jpg](<XTM4 Extended Range Test Meter For Parts - 176316416408 - 01.jpg>)
+![XTM4 Extended Range Test Meter For Parts - 176316416408 - 01.jpg](<176316416408 - 01.jpg>)

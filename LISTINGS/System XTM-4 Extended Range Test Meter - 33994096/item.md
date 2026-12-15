@@ -21,10 +21,10 @@ It comes with the power cord
 
 Pictures are of the actual unit
 
-![System XTM-4 Extended Range Test Meter - 33994096 - 01.jpg](<System XTM-4 Extended Range Test Meter - 33994096 - 01.jpg>)
-![System XTM-4 Extended Range Test Meter - 33994096 - 02.jpg](<System XTM-4 Extended Range Test Meter - 33994096 - 02.jpg>)
-![System XTM-4 Extended Range Test Meter - 33994096 - 03.jpg](<System XTM-4 Extended Range Test Meter - 33994096 - 03.jpg>)
-![System XTM-4 Extended Range Test Meter - 33994096 - 04.jpg](<System XTM-4 Extended Range Test Meter - 33994096 - 04.jpg>)
-![System XTM-4 Extended Range Test Meter - 33994096 - 05.jpg](<System XTM-4 Extended Range Test Meter - 33994096 - 05.jpg>)
-![System XTM-4 Extended Range Test Meter - 33994096 - 06.jpg](<System XTM-4 Extended Range Test Meter - 33994096 - 06.jpg>)
-![System XTM-4 Extended Range Test Meter - 33994096 - 07.jpg](<System XTM-4 Extended Range Test Meter - 33994096 - 07.jpg>)
+![System XTM-4 Extended Range Test Meter - 33994096 - 01.jpg](<33994096 - 01.jpg>)
+![System XTM-4 Extended Range Test Meter - 33994096 - 02.jpg](<33994096 - 02.jpg>)
+![System XTM-4 Extended Range Test Meter - 33994096 - 03.jpg](<33994096 - 03.jpg>)
+![System XTM-4 Extended Range Test Meter - 33994096 - 04.jpg](<33994096 - 04.jpg>)
+![System XTM-4 Extended Range Test Meter - 33994096 - 05.jpg](<33994096 - 05.jpg>)
+![System XTM-4 Extended Range Test Meter - 33994096 - 06.jpg](<33994096 - 06.jpg>)
+![System XTM-4 Extended Range Test Meter - 33994096 - 07.jpg](<33994096 - 07.jpg>)

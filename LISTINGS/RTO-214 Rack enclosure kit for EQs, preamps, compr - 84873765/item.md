@@ -13,10 +13,10 @@ _Ward Beck RTO-214 Rack enclosure kit for vintage EQs, preamps, compressors_
 
 I bought this when Ward Beck were closing down but have never used it. This is a really quick and cool solution to rack mounting and powering two 14" WB modules or four 7" WB modules.
 
-![RTO-214 Rack enclosure kit for EQs, preamps, compr - 84873765 - 01.jpg](<RTO-214 Rack enclosure kit for EQs, preamps, compr - 84873765 - 01.jpg>)
-![RTO-214 Rack enclosure kit for EQs, preamps, compr - 84873765 - 02.jpg](<RTO-214 Rack enclosure kit for EQs, preamps, compr - 84873765 - 02.jpg>)
-![RTO-214 Rack enclosure kit for EQs, preamps, compr - 84873765 - 03.jpg](<RTO-214 Rack enclosure kit for EQs, preamps, compr - 84873765 - 03.jpg>)
-![RTO-214 Rack enclosure kit for EQs, preamps, compr - 84873765 - 04.jpg](<RTO-214 Rack enclosure kit for EQs, preamps, compr - 84873765 - 04.jpg>)
-![RTO-214 Rack enclosure kit for EQs, preamps, compr - 84873765 - 05.jpg](<RTO-214 Rack enclosure kit for EQs, preamps, compr - 84873765 - 05.jpg>)
-![RTO-214 Rack enclosure kit for EQs, preamps, compr - 84873765 - 06.jpg](<RTO-214 Rack enclosure kit for EQs, preamps, compr - 84873765 - 06.jpg>)
-![RTO-214 Rack enclosure kit for EQs, preamps, compr - 84873765 - 07.jpg](<RTO-214 Rack enclosure kit for EQs, preamps, compr - 84873765 - 07.jpg>)
+![RTO-214 Rack enclosure kit for EQs, preamps, compr - 84873765 - 01.jpg](<84873765 - 01.jpg>)
+![RTO-214 Rack enclosure kit for EQs, preamps, compr - 84873765 - 02.jpg](<84873765 - 02.jpg>)
+![RTO-214 Rack enclosure kit for EQs, preamps, compr - 84873765 - 03.jpg](<84873765 - 03.jpg>)
+![RTO-214 Rack enclosure kit for EQs, preamps, compr - 84873765 - 04.jpg](<84873765 - 04.jpg>)
+![RTO-214 Rack enclosure kit for EQs, preamps, compr - 84873765 - 05.jpg](<84873765 - 05.jpg>)
+![RTO-214 Rack enclosure kit for EQs, preamps, compr - 84873765 - 06.jpg](<84873765 - 06.jpg>)
+![RTO-214 Rack enclosure kit for EQs, preamps, compr - 84873765 - 07.jpg](<84873765 - 07.jpg>)

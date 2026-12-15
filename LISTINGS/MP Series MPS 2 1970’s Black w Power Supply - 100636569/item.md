@@ -16,12 +16,12 @@ Classic vintage VU meters. Excellent condition with power supply.￼
 
 From a smoke-free, pet-free, child-free professional studio environment, where it always lived in a rack. Believed to been working order.
 
-![MP Series MPS 2 1970’s Black w Power Supply - 100636569 - 01.jpg](<MP Series MPS 2 1970’s Black w Power Supply - 100636569 - 01.jpg>)
-![MP Series MPS 2 1970’s Black w Power Supply - 100636569 - 02.jpg](<MP Series MPS 2 1970’s Black w Power Supply - 100636569 - 02.jpg>)
-![MP Series MPS 2 1970’s Black w Power Supply - 100636569 - 03.jpg](<MP Series MPS 2 1970’s Black w Power Supply - 100636569 - 03.jpg>)
-![MP Series MPS 2 1970’s Black w Power Supply - 100636569 - 04.jpg](<MP Series MPS 2 1970’s Black w Power Supply - 100636569 - 04.jpg>)
-![MP Series MPS 2 1970’s Black w Power Supply - 100636569 - 05.jpg](<MP Series MPS 2 1970’s Black w Power Supply - 100636569 - 05.jpg>)
-![MP Series MPS 2 1970’s Black w Power Supply - 100636569 - 06.jpg](<MP Series MPS 2 1970’s Black w Power Supply - 100636569 - 06.jpg>)
-![MP Series MPS 2 1970’s Black w Power Supply - 100636569 - 07.jpg](<MP Series MPS 2 1970’s Black w Power Supply - 100636569 - 07.jpg>)
-![MP Series MPS 2 1970’s Black w Power Supply - 100636569 - 08.jpg](<MP Series MPS 2 1970’s Black w Power Supply - 100636569 - 08.jpg>)
-![MP Series MPS 2 1970’s Black w Power Supply - 100636569 - 09.jpg](<MP Series MPS 2 1970’s Black w Power Supply - 100636569 - 09.jpg>)
+![MP Series MPS 2 1970’s Black w Power Supply - 100636569 - 01.jpg](<100636569 - 01.jpg>)
+![MP Series MPS 2 1970’s Black w Power Supply - 100636569 - 02.jpg](<100636569 - 02.jpg>)
+![MP Series MPS 2 1970’s Black w Power Supply - 100636569 - 03.jpg](<100636569 - 03.jpg>)
+![MP Series MPS 2 1970’s Black w Power Supply - 100636569 - 04.jpg](<100636569 - 04.jpg>)
+![MP Series MPS 2 1970’s Black w Power Supply - 100636569 - 05.jpg](<100636569 - 05.jpg>)
+![MP Series MPS 2 1970’s Black w Power Supply - 100636569 - 06.jpg](<100636569 - 06.jpg>)
+![MP Series MPS 2 1970’s Black w Power Supply - 100636569 - 07.jpg](<100636569 - 07.jpg>)
+![MP Series MPS 2 1970’s Black w Power Supply - 100636569 - 08.jpg](<100636569 - 08.jpg>)
+![MP Series MPS 2 1970’s Black w Power Supply - 100636569 - 09.jpg](<100636569 - 09.jpg>)

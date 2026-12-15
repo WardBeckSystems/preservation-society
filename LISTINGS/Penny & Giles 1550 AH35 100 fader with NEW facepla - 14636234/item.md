@@ -15,6 +15,6 @@ Vintage Penny &amp; Giles 1550 AH35 100 fader from Ward-Beck mixing console (no 
 
 The fader is fitted with a brand new faceplate that is identical to the old one, but free of scratches and use.
 
-![Penny & Giles 1550 AH35 100 fader with NEW facepla - 14636234 - 01.png](<Penny & Giles 1550 AH35 100 fader with NEW facepla - 14636234 - 01.png>)
-![Penny & Giles 1550 AH35 100 fader with NEW facepla - 14636234 - 02.png](<Penny & Giles 1550 AH35 100 fader with NEW facepla - 14636234 - 02.png>)
-![Penny & Giles 1550 AH35 100 fader with NEW facepla - 14636234 - 03.png](<Penny & Giles 1550 AH35 100 fader with NEW facepla - 14636234 - 03.png>)
+![Penny & Giles 1550 AH35 100 fader with NEW facepla - 14636234 - 01.png](<14636234 - 01.png>)
+![Penny & Giles 1550 AH35 100 fader with NEW facepla - 14636234 - 02.png](<14636234 - 02.png>)
+![Penny & Giles 1550 AH35 100 fader with NEW facepla - 14636234 - 03.png](<14636234 - 03.png>)

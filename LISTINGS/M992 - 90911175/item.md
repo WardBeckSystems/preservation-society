@@ -25,6 +25,6 @@ as is
 
 Price shown in EU includes 21% VAT unless you have entered your valid EU VAT number to your Reverb account. VAT can be deducted if you have a company with a valid EU VAT number or if you're based outside of EU. Non-EU buyer pays any import duties and tax as regulated by their local customs.
 
-![M992 - eq 80 ies - 90911175 - 01.jpg](<M992 - eq 80 ies - 90911175 - 01.jpg>)
-![M992 - eq 80 ies - 90911175 - 02.jpg](<M992 - eq 80 ies - 90911175 - 02.jpg>)
-![M992 - eq 80 ies - 90911175 - 03.jpg](<M992 - eq 80 ies - 90911175 - 03.jpg>)
+![M992 - eq 80 ies - 90911175 - 01.jpg](<90911175 - 01.jpg>)
+![M992 - eq 80 ies - 90911175 - 02.jpg](<90911175 - 02.jpg>)
+![M992 - eq 80 ies - 90911175 - 03.jpg](<90911175 - 03.jpg>)
