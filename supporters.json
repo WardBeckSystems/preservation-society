@@ -1,0 +1,10 @@
+{
+  "about": "The wall of fame of the Ward-Beck Systems Preservation Society: the people who support and contribute to it. One list shared by every repo and site: the XTM shows it under QUOTES in SETTINGS, read from https://raw.githubusercontent.com/WardBeckSystems/preservation-society/main/supporters.json. Add one: {\"name\": \"…\", \"as\": [\"supporter\", \"contributor\"], \"for\": \"optional: what they gave or did\", \"since\": \"YYYY-MM-DD\"}. Donations: hardware, software, documentation (an issue on this repo), or PayPal (paypal.me/APKaudio).",
+  "people": [
+    { "name": "Nicolas Sturmel", "as": ["supporter", "contributor"], "since": "2026-12-17" },
+    { "name": "Andreas Hildebrand", "as": ["supporter", "contributor"], "since": "2026-12-17" },
+    { "name": "Leigh Whitcomb", "as": ["supporter", "contributor"], "since": "2026-12-17" },
+    { "name": "Paul Briscoe", "as": ["supporter", "contributor"], "since": "2026-12-17" },
+    { "name": "Richard L. Hess", "as": ["supporter", "contributor"], "since": "2026-12-17" }
+  ]
+}
