@@ -118,7 +118,8 @@
       "as": [
         "supporter"
       ],
-      "since": "2026-12-17"
+      "since": "2026-12-17",
+      "pin": 4
     },
     {
       "name": "Bill K.",
