@@ -1,10 +1,194 @@
 {
-  "about": "The wall of fame of the Ward-Beck Systems Preservation Society: the people who support and contribute to it. One list shared by every repo and site: the XTM shows it under QUOTES in SETTINGS, read from https://raw.githubusercontent.com/WardBeckSystems/preservation-society/main/supporters.json. Add one: {\"name\": \"…\", \"as\": [\"supporter\", \"contributor\"], \"for\": \"optional: what they gave or did\", \"since\": \"YYYY-MM-DD\"}. Donations: hardware, software, documentation (an issue on this repo), or PayPal (paypal.me/APKaudio).",
+  "about": "The wall of fame of the Ward-Beck Systems Preservation Society: the people who support and contribute to it. One list shared by every repo and site: the XTM shows it under QUOTES in SETTINGS, read from https://raw.githubusercontent.com/WardBeckSystems/preservation-society/main/supporters.json. Add one: {\"name\": \"…\", \"as\": [\"supporter\", \"contributor\"], \"for\": \"optional: what they gave or did\", \"since\": \"YYYY-MM-DD\"}. Donations: hardware, software, documentation (an issue on this repo), or PayPal (paypal.me/APKaudio). \"pin\": n puts a name at the top, in full, in that order (the founders first); the rest roll in three columns.",
   "people": [
-    { "name": "Nicolas Sturmel", "as": ["supporter", "contributor"], "since": "2026-12-17" },
-    { "name": "Andreas Hildebrand", "as": ["supporter", "contributor"], "since": "2026-12-17" },
-    { "name": "Leigh Whitcomb", "as": ["supporter", "contributor"], "since": "2026-12-17" },
-    { "name": "Paul Briscoe", "as": ["supporter", "contributor"], "since": "2026-12-17" },
-    { "name": "Richard L. Hess", "as": ["supporter", "contributor"], "since": "2026-12-17" }
+    {
+      "name": "Rodger Beck",
+      "as": [
+        "founder"
+      ],
+      "for": "Ward-Beck Systems, co-founder",
+      "pin": 1
+    },
+    {
+      "name": "Ron Ward",
+      "as": [
+        "founder"
+      ],
+      "for": "Ward-Beck Systems, co-founder",
+      "pin": 2
+    },
+    {
+      "name": "Eugene and Colleen Johnson",
+      "as": [
+        "supporter"
+      ],
+      "pin": 3
+    },
+    {
+      "name": "Nicolas Sturmel",
+      "as": [
+        "supporter",
+        "contributor"
+      ],
+      "since": "2026-12-17"
+    },
+    {
+      "name": "Andreas Hildebrand",
+      "as": [
+        "supporter",
+        "contributor"
+      ],
+      "since": "2026-12-17"
+    },
+    {
+      "name": "Leigh Whitcomb",
+      "as": [
+        "supporter",
+        "contributor"
+      ],
+      "since": "2026-12-17"
+    },
+    {
+      "name": "Paul Briscoe",
+      "as": [
+        "supporter",
+        "contributor"
+      ],
+      "since": "2026-12-17"
+    },
+    {
+      "name": "Richard L. Hess",
+      "as": [
+        "supporter",
+        "contributor"
+      ],
+      "since": "2026-12-17"
+    },
+    {
+      "name": "Arthur B.",
+      "as": [
+        "supporter"
+      ],
+      "since": "2026-12-17"
+    },
+    {
+      "name": "Warren B.",
+      "as": [
+        "supporter"
+      ],
+      "since": "2026-12-17"
+    },
+    {
+      "name": "Catherine North Electronics",
+      "as": [
+        "supporter"
+      ],
+      "since": "2026-12-17"
+    },
+    {
+      "name": "Pete E.",
+      "as": [
+        "supporter"
+      ],
+      "since": "2026-12-17"
+    },
+    {
+      "name": "Mike G.",
+      "as": [
+        "supporter"
+      ],
+      "since": "2026-12-17"
+    },
+    {
+      "name": "Gruning Audioworks, LLC",
+      "as": [
+        "supporter"
+      ],
+      "since": "2026-12-17"
+    },
+    {
+      "name": "Anne G.",
+      "as": [
+        "supporter"
+      ],
+      "since": "2026-12-17"
+    },
+    {
+      "name": "Kevin Lyver and the Lyver Family",
+      "as": [
+        "supporter"
+      ],
+      "since": "2026-12-17"
+    },
+    {
+      "name": "Bill K.",
+      "as": [
+        "supporter"
+      ],
+      "since": "2026-12-17"
+    },
+    {
+      "name": "Mike K.",
+      "as": [
+        "supporter"
+      ],
+      "since": "2026-12-17"
+    },
+    {
+      "name": "John Jay L.",
+      "as": [
+        "supporter"
+      ],
+      "since": "2026-12-17"
+    },
+    {
+      "name": "Tim L.",
+      "as": [
+        "supporter"
+      ],
+      "since": "2026-12-17"
+    },
+    {
+      "name": "Jason L.",
+      "as": [
+        "supporter"
+      ],
+      "since": "2026-12-17"
+    },
+    {
+      "name": "Christopher M.",
+      "as": [
+        "supporter"
+      ],
+      "since": "2026-12-17"
+    },
+    {
+      "name": "Tristan M.",
+      "as": [
+        "supporter"
+      ],
+      "since": "2026-12-17"
+    },
+    {
+      "name": "Phil P.",
+      "as": [
+        "supporter"
+      ],
+      "since": "2026-12-17"
+    },
+    {
+      "name": "QuadTwistedPair.com",
+      "as": [
+        "supporter"
+      ],
+      "since": "2026-12-17"
+    },
+    {
+      "name": "Garth R.",
+      "as": [
+        "supporter"
+      ],
+      "since": "2026-12-17"
+    }
   ]
 }
