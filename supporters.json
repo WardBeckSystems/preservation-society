@@ -2,7 +2,7 @@
   "about": "The wall of fame of the Ward-Beck Systems Preservation Society: the people who support and contribute to it. One list shared by every repo and site: the XTM shows it under QUOTES in SETTINGS, read from https://raw.githubusercontent.com/WardBeckSystems/preservation-society/main/supporters.json. Add one: {\"name\": \"…\", \"as\": [\"supporter\", \"contributor\"], \"for\": \"optional: what they gave or did\", \"since\": \"YYYY-MM-DD\"}. Donations: hardware, software, documentation (an issue on this repo), or PayPal (paypal.me/APKaudio). \"pin\": n puts a name at the top, in full, in that order (the founders first); the rest roll in three columns.",
   "people": [
     {
-      "name": "Rodger Beck",
+      "name": "Rodger and Warren Beck",
       "as": [
         "founder"
       ],
@@ -114,12 +114,20 @@
       "since": "2026-12-17"
     },
     {
-      "name": "Kevin Lyver and the Lyver Family",
+      "name": "Kevin Lyver and Family",
       "as": [
         "supporter"
       ],
       "since": "2026-12-17",
       "pin": 4
+    },
+    {
+      "name": "Elizabeth, Edward and Alex",
+      "as": [
+        "supporter"
+      ],
+      "since": "2026-12-19",
+      "pin": 5
     },
     {
       "name": "Bill K.",
