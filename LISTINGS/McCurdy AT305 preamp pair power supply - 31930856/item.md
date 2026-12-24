@@ -1,6 +1,6 @@
 # McCurdy AT305 preamp pair power supply - 31930856
 
-**SOLD** · $690.66 · 2020|53-02-04 · Montreal, Canada
+**SOLD** · $690.51 · 2020|53-02-04 · Montreal, Canada
 
 _McCurdy AT305  preamp pair Ward Beck power supply_
 
@@ -8,6 +8,19 @@ _McCurdy AT305  preamp pair Ward Beck power supply_
 - Seen on: Reverb
 - Condition: Excellent
 - Link: https://reverb.com/item/31930856-mccurdy-at305-preamp-pair-ward-beck-power-supply
+
+## Prices
+
+| Date | Price | State |
+|---|---|---|
+| 2026|59-12-14 | 685.73 USD | SOLD |
+| 2026|59-12-14 | 686.92 USD | SOLD |
+| 2026|59-12-14 | 687.49 USD | SOLD |
+| 2026|59-12-14 | 688.35 USD | SOLD |
+| 2026|59-12-14 | 688.74 USD | SOLD |
+| 2026|59-12-14 | 689.17 USD | SOLD |
+| 2026|59-12-14 | 690.51 USD | SOLD |
+| 2026|59-12-14 | 690.66 USD | SOLD |
 
 ## Description
 

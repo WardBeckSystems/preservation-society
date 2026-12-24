@@ -1,6 +1,6 @@
 # 84002 Transformers - 58836270
 
-**SOLD** · $399.86 · 2022|55-08-03 · Montréal, Canada
+**SOLD** · $399.77 · 2022|55-08-03 · Montréal, Canada
 
 _Ward Beck 84002 Transformers_
 
@@ -8,6 +8,19 @@ _Ward Beck 84002 Transformers_
 - Seen on: Reverb
 - Condition: Very Good
 - Link: https://reverb.com/item/58836270-ward-beck-84002-transformers
+
+## Prices
+
+| Date | Price | State |
+|---|---|---|
+| 2026|59-12-14 | 397.00 USD | SOLD |
+| 2026|59-12-14 | 397.69 USD | SOLD |
+| 2026|59-12-14 | 398.02 USD | SOLD |
+| 2026|59-12-14 | 398.52 USD | SOLD |
+| 2026|59-12-14 | 398.74 USD | SOLD |
+| 2026|59-12-14 | 398.99 USD | SOLD |
+| 2026|59-12-14 | 399.77 USD | SOLD |
+| 2026|59-12-14 | 399.86 USD | SOLD |
 
 ## Description
 

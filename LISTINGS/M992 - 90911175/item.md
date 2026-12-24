@@ -1,6 +1,6 @@
 # M992 - eq 80 ies - 90911175
 
-**LIVE** · $259.97 · 2026|59-10-16 · Halle-Zoersel, Belgium
+**LIVE** · $245.69 · 2026|59-12-18 · Halle-Zoersel, Belgium
 
 _Ward Beck M992 eq 80 ies?_
 
@@ -8,6 +8,19 @@ _Ward Beck M992 eq 80 ies?_
 - Seen on: Reverb
 - Condition: Very Good
 - Link: https://reverb.com/item/90911175-ward-beck-m992-eq-80-ies
+
+## Prices
+
+| Date | Price | State |
+|---|---|---|
+| 2026|59-12-14 | 259.97 USD | LIVE |
+| 2026|59-12-15 | 258.82 USD | LIVE |
+| 2026|59-12-16 | 258.27 USD | LIVE |
+| 2026|59-12-17 | 258.12 USD | LIVE |
+| 2026|59-12-18 | 245.96 USD | LIVE |
+| 2026|59-12-19 | 246.31 USD | LIVE |
+| 2026|59-12-22 | 245.66 USD | LIVE |
+| 2026|59-12-23 | 245.69 USD | LIVE |
 
 ## Description
 

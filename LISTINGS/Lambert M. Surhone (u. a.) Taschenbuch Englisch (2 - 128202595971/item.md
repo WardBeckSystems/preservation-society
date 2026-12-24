@@ -1,12 +1,19 @@
 # Lambert M. Surhone (u. a.) Taschenbuch Englisch (2 - 128202595971
 
-**LIVE** · $156.33 Buy It Now, Click to see shipping cost, eBay Money Back Guarantee · 2026|59-11-18 · Dissen a.T.W., DE
+**ENDED** · $156.33 Buy It Now, Click to see shipping cost, eBay Money Back Guarantee · 2026|59-11-18 · Dissen a.T.W., DE
 
 _Lambert M. Surhone (u. a.) | Ward- Beck Systems | Taschenbuch | Englisch (2026)_
 
 - Item: 128202595971
 - Seen on: eBay (PicClick)
 - Link: https://www.ebay.com/itm/128202595971
+
+## Prices
+
+| Date | Price | State |
+|---|---|---|
+| 2026|59-12-14 | 156.33 USD | LIVE |
+| 2026|59-12-15 | 156.33 USD | ENDED |
 
 ## Description
 

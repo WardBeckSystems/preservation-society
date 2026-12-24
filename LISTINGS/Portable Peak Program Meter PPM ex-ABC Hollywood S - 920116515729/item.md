@@ -17,6 +17,13 @@ _Ward-Beck WBS Portable Peak Program Meter PPM ex-ABC Hollywood SMAG_
 |---|---|---|
 | 2026|59-12-14 | 295.00 USD | LIVE |
 | 2026|59-12-14 | 424.27 CAD | LIVE |
+| 2026|59-12-15 | 425.57 CAD | LIVE |
+| 2026|59-12-16 | 425.51 CAD | LIVE |
+| 2026|59-12-17 | 427.25 CAD | LIVE |
+| 2026|59-12-18 | 426.01 CAD | LIVE |
+| 2026|59-12-19 | 425.71 CAD | LIVE |
+| 2026|59-12-22 | 424.00 CAD | LIVE |
+| 2026|59-12-23 | 423.27 CAD | LIVE |
 
 ## Description
 

@@ -1,6 +1,6 @@
 # XTM4 Meters - 76684319
 
-**SOLD** · $508.91 · 2023|56-12-03 · Peterborough, Canada
+**SOLD** · $508.80 · 2023|56-12-03 · Peterborough, Canada
 
 _Ward Beck XTM4 Meters_
 
@@ -8,6 +8,19 @@ _Ward Beck XTM4 Meters_
 - Seen on: Reverb
 - Condition: Excellent
 - Link: https://reverb.com/item/76684319-ward-beck-xtm4-meters
+
+## Prices
+
+| Date | Price | State |
+|---|---|---|
+| 2026|59-12-14 | 505.27 USD | SOLD |
+| 2026|59-12-14 | 506.15 USD | SOLD |
+| 2026|59-12-14 | 506.57 USD | SOLD |
+| 2026|59-12-14 | 507.21 USD | SOLD |
+| 2026|59-12-14 | 507.49 USD | SOLD |
+| 2026|59-12-14 | 507.81 USD | SOLD |
+| 2026|59-12-14 | 508.80 USD | SOLD |
+| 2026|59-12-14 | 508.91 USD | SOLD |
 
 ## Description
 

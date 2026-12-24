@@ -1,6 +1,6 @@
 # Pair of Microphone Preamps, Gruning Conversion - 35651789
 
-**SOLD** · $500 · 2020|53-09-07 · Reno, NV, United States
+**SOLD** · $500 · 2020|53-09-06 · Reno, NV, United States
 
 _Pair of Ward Beck Microphone Preamps, Gruning Conversion_
 

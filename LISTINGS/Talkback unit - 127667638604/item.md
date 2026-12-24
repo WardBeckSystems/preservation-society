@@ -16,6 +16,13 @@ _Vintage WBS Ward Beck Systems Talkback unit_
 |---|---|---|
 | 2026|59-12-14 | 22.00 USD | LIVE |
 | 2026|59-12-14 | 179.78 CAD | LIVE |
+| 2026|59-12-15 | 180.33 CAD | LIVE |
+| 2026|59-12-16 | 180.30 CAD | LIVE |
+| 2026|59-12-17 | 181.04 CAD | LIVE |
+| 2026|59-12-18 | 180.51 CAD | LIVE |
+| 2026|59-12-19 | 180.39 CAD | LIVE |
+| 2026|59-12-22 | 179.66 CAD | LIVE |
+| 2026|59-12-23 | 179.35 CAD | LIVE |
 
 ## Description
 

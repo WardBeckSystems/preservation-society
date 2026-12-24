@@ -1,6 +1,6 @@
 # XTM4 Extended Range Stereo Test Meter (VU + PPM) - 86716460
 
-**SOLD** · $545.26 · 2025|58-01-20 · Montréal, Canada
+**SOLD** · $545.14 · 2025|58-01-20 · Montréal, Canada
 
 _Wardbeck XTM4 Extended Range Stereo Test Meter (VU + PPM)- Black_
 
@@ -8,6 +8,19 @@ _Wardbeck XTM4 Extended Range Stereo Test Meter (VU + PPM)- Black_
 - Seen on: Reverb
 - Condition: Excellent
 - Link: https://reverb.com/item/86716460-wardbeck-xtm4-extended-range-stereo-test-meter-vu-ppm-black
+
+## Prices
+
+| Date | Price | State |
+|---|---|---|
+| 2026|59-12-14 | 541.37 USD | SOLD |
+| 2026|59-12-14 | 542.30 USD | SOLD |
+| 2026|59-12-14 | 542.76 USD | SOLD |
+| 2026|59-12-14 | 543.44 USD | SOLD |
+| 2026|59-12-14 | 543.74 USD | SOLD |
+| 2026|59-12-14 | 544.08 USD | SOLD |
+| 2026|59-12-14 | 545.14 USD | SOLD |
+| 2026|59-12-14 | 545.26 USD | SOLD |
 
 ## Description
 

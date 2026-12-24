@@ -16,6 +16,13 @@ _Rack Mount WBS Ward-Beck Systems RA-24 Audio / Video Routing Switcher_
 |---|---|---|
 | 2026|59-12-14 | 23.00 USD | LIVE |
 | 2026|59-12-14 | 284.72 CAD | LIVE |
+| 2026|59-12-15 | 285.59 CAD | LIVE |
+| 2026|59-12-16 | 285.55 CAD | LIVE |
+| 2026|59-12-17 | 286.72 CAD | LIVE |
+| 2026|59-12-18 | 285.89 CAD | LIVE |
+| 2026|59-12-19 | 285.69 CAD | LIVE |
+| 2026|59-12-22 | 284.54 CAD | LIVE |
+| 2026|59-12-23 | 284.05 CAD | LIVE |
 
 ## Description
 

@@ -1,6 +1,6 @@
 # Record Systemes VU METER (TSL) - 5877109
 
-**SOLD** · $251.21 · 2017|50-07-10 · Liege, Belgium
+**SOLD** · $248.20 · 2017|50-07-10 · Liege, Belgium
 
 _Record Systemes VU METER ( TSL WARDBECK )_
 
@@ -8,6 +8,19 @@ _Record Systemes VU METER ( TSL WARDBECK )_
 - Seen on: Reverb
 - Condition: Excellent
 - Link: https://reverb.com/item/5877109-record-systemes-vu-meter-tsl-wardbeck
+
+## Prices
+
+| Date | Price | State |
+|---|---|---|
+| 2026|59-12-14 | 248.18 USD | SOLD |
+| 2026|59-12-14 | 248.20 USD | SOLD |
+| 2026|59-12-14 | 248.48 USD | SOLD |
+| 2026|59-12-14 | 248.82 USD | SOLD |
+| 2026|59-12-14 | 249.43 USD | SOLD |
+| 2026|59-12-14 | 249.57 USD | SOLD |
+| 2026|59-12-14 | 250.10 USD | SOLD |
+| 2026|59-12-14 | 251.21 USD | SOLD |
 
 ## Description
 

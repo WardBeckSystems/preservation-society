@@ -16,6 +16,12 @@ _Amphenol 16 Contact Female Panel Rack Connector PN 26-190-16 - Ward-Beck_
 |---|---|---|
 | 2026|59-09-14 | 15.54 USD | SOLD |
 | 2026|59-12-14 | 21.57 CAD | LIVE |
+| 2026|59-12-15 | 21.64 CAD | LIVE |
+| 2026|59-12-17 | 21.72 CAD | LIVE |
+| 2026|59-12-18 | 21.66 CAD | LIVE |
+| 2026|59-12-19 | 21.65 CAD | LIVE |
+| 2026|59-12-22 | 21.56 CAD | LIVE |
+| 2026|59-12-23 | 21.52 CAD | LIVE |
 
 ## Description
 

@@ -1,6 +1,6 @@
 # M467M - Noise Gate and Meter Module - 35755360
 
-**SOLD** · $64.62 · 2020|53-09-14 · Summerland, Canada
+**SOLD** · $64.60 · 2020|53-09-14 · Summerland, Canada
 
 _Ward Beck  M467M_
 
@@ -8,6 +8,19 @@ _Ward Beck  M467M_
 - Seen on: Reverb
 - Condition: Good
 - Link: https://reverb.com/item/35755360-ward-beck-m467m
+
+## Prices
+
+| Date | Price | State |
+|---|---|---|
+| 2026|59-12-14 | 64.16 USD | SOLD |
+| 2026|59-12-14 | 64.27 USD | SOLD |
+| 2026|59-12-14 | 64.32 USD | SOLD |
+| 2026|59-12-14 | 64.40 USD | SOLD |
+| 2026|59-12-14 | 64.44 USD | SOLD |
+| 2026|59-12-14 | 64.48 USD | SOLD |
+| 2026|59-12-14 | 64.60 USD | SOLD |
+| 2026|59-12-14 | 64.62 USD | SOLD |
 
 ## Description
 

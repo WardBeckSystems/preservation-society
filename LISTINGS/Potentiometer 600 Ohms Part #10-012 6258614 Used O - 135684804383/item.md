@@ -16,6 +16,13 @@ _Potentiometer 600 Ohms Part #10-012 6258614 Used On Ward Beck PL Stations_
 |---|---|---|
 | 2026|59-12-14 | 21.00 USD | LIVE |
 | 2026|59-12-14 | 30.20 CAD | LIVE |
+| 2026|59-12-15 | 30.29 CAD | LIVE |
+| 2026|59-12-17 | 30.41 CAD | LIVE |
+| 2026|59-12-18 | 30.33 CAD | LIVE |
+| 2026|59-12-19 | 30.31 CAD | LIVE |
+| 2026|59-12-22 | 30.18 CAD | LIVE |
+| 2026|59-12-23 | 21.00 USD | ENDED |
+| 2026|59-12-23 | 30.13 CAD | LIVE |
 
 ## Description
 

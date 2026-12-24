@@ -16,6 +16,13 @@ _Ward-Beck Systems 8-114 ISS 9 Vintage Broadcast Audio Circuit Board Module WBS_
 |---|---|---|
 | 2026|59-12-14 | 249.00 USD | LIVE |
 | 2026|59-12-14 | 358.11 CAD | LIVE |
+| 2026|59-12-15 | 359.21 CAD | LIVE |
+| 2026|59-12-16 | 359.16 CAD | LIVE |
+| 2026|59-12-17 | 360.63 CAD | LIVE |
+| 2026|59-12-18 | 359.58 CAD | LIVE |
+| 2026|59-12-19 | 324.70 CAD | LIVE |
+| 2026|59-12-22 | 323.39 CAD | LIVE |
+| 2026|59-12-23 | 322.83 CAD | LIVE |
 
 ## Description
 

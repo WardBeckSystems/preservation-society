@@ -1,6 +1,6 @@
 # M461S - Input Module - 91538878
 
-**SOLD** · $436.21 · 2025|58-07-24 · Vancouver, Canada
+**SOLD** · $436.11 · 2025|58-07-24 · Vancouver, Canada
 
 _Ward Beck M461s 70s/80s - Black_
 
@@ -8,6 +8,19 @@ _Ward Beck M461s 70s/80s - Black_
 - Seen on: Reverb
 - Condition: Good
 - Link: https://reverb.com/item/91538878-ward-beck-m461s-70s-80s-black
+
+## Prices
+
+| Date | Price | State |
+|---|---|---|
+| 2026|59-12-14 | 433.09 USD | SOLD |
+| 2026|59-12-14 | 433.84 USD | SOLD |
+| 2026|59-12-14 | 434.21 USD | SOLD |
+| 2026|59-12-14 | 434.75 USD | SOLD |
+| 2026|59-12-14 | 434.99 USD | SOLD |
+| 2026|59-12-14 | 435.26 USD | SOLD |
+| 2026|59-12-14 | 436.11 USD | SOLD |
+| 2026|59-12-14 | 436.21 USD | SOLD |
 
 ## Description
 

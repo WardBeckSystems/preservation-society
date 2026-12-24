@@ -1,6 +1,6 @@
 # R2000 - R2k audio console - 1068012352443336
 
-**LIVE** · CA$1,200 · 2026|59-09-07 · Toronto, ON
+**ENDED** · CA$1,200 · 2026|59-09-07 · Toronto, ON
 
 _Ward Beck systems WBS R2k audio console_
 

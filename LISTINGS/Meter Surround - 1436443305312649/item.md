@@ -1,6 +1,6 @@
 # Meter Surround - 1436443305312649
 
-**LIVE** · CA$750 · 2026|59-11-16 · Montréal, QC
+**ENDED** · CA$750 · 2026|59-11-16 · Montréal, QC
 
 _Meter Ward beck Surround_
 
